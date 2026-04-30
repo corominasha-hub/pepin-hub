@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  background: #f4f3f0;
+  color: #1a1a1a;
+}
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f3f0;
+  --bg-tertiary: #e8e7e3;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b6a66;
+  --text-tertiary: #9b9a96;
+  --border: #e0dfd9;
+  --border-strong: #c8c7c1;
+  --blue: #185FA5;
+  --blue-light: #E6F1FB;
+  --blue-text: #0C447C;
+  --green: #0F6E56;
+  --green-light: #EAF3DE;
+  --green-text: #27500A;
+  --amber: #BA7517;
+  --amber-light: #FAEEDA;
+  --amber-text: #633806;
+  --red: #A32D2D;
+  --red-light: #FCEBEB;
+  --red-text: #791F1F;
+  --gray-light: #F1EFE8;
+  --gray-text: #444441;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+button { font-family: inherit; cursor: pointer; }
+input, select, textarea { font-family: inherit; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); border: 0;
+}
